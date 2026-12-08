@@ -1,5 +1,7 @@
 # Automated Exploratory Data Analysis
 
+**Live demo:** https://elsayedelmandoh-automated-eda.hf.space
+
 ## Table of Contents
 
 - [Project Overview](#project-overview)
